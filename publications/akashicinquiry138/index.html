@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AkashicINQUIRY138 · Could Time Have Existed Before the Big Bang?</title><meta name="description" content="HOMESENSE902 research companion on finite space, the arrow of time and what might precede the hot Big Bang. Includes a figure-eight demo."><link rel="canonical" href="https://tws9stmcbf-web.github.io/akashicnet-media/publications/akashicinquiry138/"><style>
+:root{color-scheme:dark;--bg:#0b1520;--paper:#132532;--line:#3a525c;--ink:#f7f0e2;--muted:#bad0d4;--gold:#ffcc90;--teal:#96ecde}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.04rem/1.65 system-ui,sans-serif}
+a{color:var(--teal);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.header{border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem max(5vw,calc((100vw - 1260px)/2));background:#0b1520}
+.header a{color:var(--ink);text-decoration:none;font-weight:650}
+.header nav{display:flex;gap:1rem;flex-wrap:wrap}
+.header nav a{font-size:.92rem;color:var(--muted)}
+.hero{padding:5rem max(5vw,calc((100vw - 1120px)/2)) 4rem;background:radial-gradient(ellipse at 86% 22%,#213f47 0%,transparent 55%),linear-gradient(140deg,#111a26,#14313b);border-bottom:1px solid var(--line)}
+.eyebrow{letter-spacing:.08em;font-weight:720;color:var(--gold);margin:0 0 .45rem}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.6vw,5.5rem);max-width:16ch;margin:.2rem 0 1.15rem}
+h2{font-size:clamp(1.7rem,4vw,2.7rem);margin:0 0 1.1rem}
+h3{font-size:1.5rem;margin:1.65rem 0 .65rem}
+.hero p:last-child{max-width:58ch;color:var(--muted);font-size:1.23rem;margin-bottom:0}
+main,footer{width:min(1120px,90vw);margin:auto}
+section{padding:2.6rem 0;border-bottom:1px solid var(--line)}
+p,li{max-width:75ch}ul,ol{padding-left:1.4rem}li+li{margin-top:.65rem}
+section p:first-of-type{margin-top:0}
+.table-wrap{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:.98rem}
+td,th{padding:.75rem .85rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--teal);background:var(--paper)}td:first-child{min-width:9rem}
+.demo{background:#142a35;border:1px solid var(--line);border-radius:1.25rem;padding:clamp(.65rem,3vw,2.25rem);margin:2rem 0}
+canvas{display:block;width:100%;height:auto;border-radius:.75rem;background:#112437}
+.instrument{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:1rem 0}
+.instrument div{padding:.55rem .6rem;border-top:1px solid var(--line)}
+.instrument span{display:block;color:var(--muted);font-size:.78rem}
+.instrument strong{display:block;color:var(--gold);font-size:clamp(1.15rem,4vw,1.8rem);font-variant-numeric:tabular-nums}
+.controls{display:flex;gap:.6rem;flex-wrap:wrap}
+button{color:var(--ink);background:#213d49;border:1px solid #5b807d;padding:.53rem .9rem;border-radius:.45rem;min-height:44px;font:inherit;cursor:pointer}
+#play{background:var(--teal);color:#082328;font-weight:700}
+.demo-note{font-size:.94rem;color:var(--muted);margin:1rem 0 0}
+footer{padding:1.5rem 0 3rem;color:var(--muted);font-size:.9rem}
+@media(max-width:600px){.hero{padding-block:3.2rem 2.8rem}.header{align-items:flex-start;flex-direction:column}.demo-text,.demo-note{padding-inline:.25rem}}
+</style></head>
+<body><header class="header"><a href="https://akashicnet.org/">AkashicNET</a><nav aria-label="Inquiry navigation"><a href="#demo">Figure-Eight Demo</a><a href="#gaps">What Would It Take?</a><a href="https://akashicnet.org/akashic-inquiry">Inquiry Catalogue</a></nav></header>
+<div class="hero"><p class="eyebrow">AkashicINQUIRY138 · HOMESENSE902 Research Companion</p><h1>Could Time Have Existed Before the Big Bang?</h1><p>Could space have a finite volume at each moment while the universe has no first moment? Explore the difference with four surfers on one fixed route.</p></div>
+<main><section id="abstract"><h2>AkashicABSTRACT</h2><p>The universe was once hot, dense and expanding. Light-element abundances and the cosmic microwave background give us distinct records of those early conditions. Whether the hot Big Bang followed an earlier phase remains open. Some models allow an infinite past, some propose an earlier cycle and others ask whether ordinary time is the right way to describe the earliest conditions. One possibility brings the geometry and the history together. Could the whole of space have a finite volume at each moment, while the history of those moments extends indefinitely? We can ask how the shape of space and an earlier phase might each leave a trace in the oldest light we can see.</p></section>
+<section id="demo" class="demo"><div class="demo-text"><h2>Surf the Same Figure Eight</h2>
+<p>Four surfers, a fixed route and a clock that keeps counting. Select <strong>Add One Lap</strong> to advance four seconds and return every surfer to the same point on the route.</p></div>
+<canvas id="ocean" width="1000" height="420" aria-label="A human, a cat, a dog and a frog follow a figure-eight route across the sea."></canvas>
+<div class="instrument"><div><span>Elapsed Time</span><strong id="elapsed">0.0 s</strong></div><div><span>Completed Laps</span><strong id="lap">0</strong></div><div><span>Time per Lap</span><strong>4 s</strong></div></div>
+<div class="controls"><button id="play" type="button">Play</button><button id="step" type="button">Add One Lap</button><button id="reset" type="button">Reset</button></div>
+<noscript><p>JavaScript is required for the playable demo. <a href="https://akashicnet.org/visuals/time-in-a-finite-figure-eight">Open the original animation</a>.</p></noscript>
+<p class="demo-note">The path has a fixed size. Returning to the same position leaves the elapsed time greater than before. This illustrates how a finite spatial structure can coexist with a rule that continues indefinitely. <a href="https://akashicnet.org/visuals/time-in-a-finite-figure-eight">Original HOMESENSE Figure-Eight Animation</a></p></section>
+<section id="gaps"><h2>What Might the Standard Model Be Missing?</h2>
+<p>The standard cosmological model, ΛCDM, describes the expansion and gives a successful account of much of what we observe. Its classical description runs out at the earliest limit of the extrapolation. This leaves questions about quantum gravity, the initial low entropy and the mechanism behind any early inflationary phase. The model also leaves the underlying nature of dark matter and dark energy open. <a href="https://www.einstein-online.info/en/beginning/">Einstein Online</a> · <a href="https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/">NASA</a></p>
+<h3>What Would a Wider Theory Need?</h3>
+<ol><li><strong>Define the geometry and the clock.</strong> Show how space can be finite and how far physical time extends. Describe the transition into the hot expanding phase.</li>
+<li><strong>Recover what already works.</strong> Account for light-element abundances, the microwave background, expansion and the distribution of galaxies.</li>
+<li><strong>Make a prediction that differs.</strong> Give a specific pattern in the microwave background or an early gravitational-wave signal, with a way to distinguish it from competing explanations. Detecting an earlier phase would extend the observed history. An infinite past would still be a conclusion drawn from the model.</li></ol>
+<p><strong>If the past extends without a beginning, the hot Big Bang is a transition.</strong> Finite spatial volume alone leaves the duration of cosmic history open. <a href="https://doi.org/10.1088/0264-9381/21/1/015">Ellis and Maartens</a> · <a href="https://doi.org/10.1051/0004-6361/201833910">Planck Cosmological Parameters</a></p></section>
+<section id="evidence"><h2>How Far Back Can We Look?</h2><p><strong>About 13.8 billion years</strong> is the age inferred from Planck observations using the standard cosmological model. The observed abundances of light elements help us reconstruct conditions in the <strong>first few minutes</strong>. The oldest light we can see, the cosmic microwave background, comes from about <strong>380,000 years</strong> into the expansion. Its temperature today is about <strong>2.725 K</strong>. Each number tells us something about how the universe evolved. Whether time had a first moment remains open. <a href="https://doi.org/10.1051/0004-6361/201833910">Planck Cosmological Parameters</a> · <a href="https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf">Particle Data Group Review</a> · <a href="https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/">NASA on the Cosmic Microwave Background</a> · <a href="https://doi.org/10.1088/0004-637X/707/2/916">Fixsen’s Temperature Analysis</a> · <a href="https://www.einstein-online.info/en/spotlight/big_bangs/">Einstein Online on the Two Meanings of Big Bang</a></p></section>
+<section id="finite-space"><h2>Could Finite Space Have Unbounded Time?</h2><p><strong>Yes, in a model.</strong> Imagine taking a snapshot of all of space at every moment. Each snapshot could have a finite volume and no edge, much as the surface of the Earth has a finite area and no edge. The sequence of snapshots could still extend arbitrarily far into the past. In the closed-universe model by Ellis and Maartens, a finite-sized universe approaches a static state as you go indefinitely far back, then expands and enters the hot Big Bang phase. <a href="https://doi.org/10.1088/0264-9381/21/1/015">Ellis and Maartens</a></p>
+<h3>What Would Follow If It Were True?</h3>
+<ul><li><strong>A different role for the Big Bang.</strong> If the past were infinite, the hot Big Bang would mark a transition in a longer history. The roughly 13.8-billion-year estimate would still describe the age inferred for the part of cosmic history covered by the standard model. <a href="https://doi.org/10.1051/0004-6361/201833910">Planck Cosmological Parameters</a></li><li><strong>Room for change without a spatial edge.</strong> A universe could have finite volume at each moment and still expand. A finite spatial volume by itself places no limit on how many moments it can have. <a href="https://doi.org/10.1088/0264-9381/21/1/015">Ellis and Maartens</a></li><li><strong>The arrow would still need explaining.</strong> An unlimited timeline leaves the entropy question open. We would still need to explain why our hot early phase had unusually low gravitational entropy and why entropy has tended to grow in the direction we call the future. <a href="https://iep.utm.edu/time-arrow-of/">Arrow of Time</a></li></ul>
+<h3>What Could We Test?</h3>
+<p>The shape of space and the duration of its history call for different observations. In some compact geometries, light can reach us by more than one route and produce matching circles in the cosmic microwave background. Planck found no statistically significant matching pairs in the maps it tested. That limits the sizes and geometries that would produce detectable patterns. A claim about a phase before the hot Big Bang would also need its own distinguishable signal. Even finding that signal would tell us about a particular earlier phase. Inferring an infinite past would depend on the wider model. <a href="https://doi.org/10.1051/0004-6361/201525829">Planck’s Search for Cosmic Topology</a></p></section>
+<section id="models"><h2>What Could Have Come Before?</h2><div class="table-wrap"><table><thead><tr><th scope="col">Idea</th><th scope="col">What the Model Proposes</th></tr></thead><tbody><tr><td><strong>An Infinite Past</strong></td><td>Ellis and Maartens describe a universe that approaches a static state as you go indefinitely far back, then inflates and enters a hot Big Bang phase. <a href="https://doi.org/10.1088/0264-9381/21/1/015">Original Paper</a></td></tr><tr><td><strong>Two Cosmic Arrows</strong></td><td>Carroll and Chen propose a speculative cosmology in which entropy can grow away from a low-entropy region in opposite directions. Each side would have its own thermodynamic future. <a href="https://arxiv.org/abs/hep-th/0410270">Original Preprint</a></td></tr><tr><td><strong>An Earlier Cycle</strong></td><td>Steinhardt and Turok propose a sequence of expanding and contracting epochs. In Penrose’s conformal cyclic cosmology, rescaling spacetime connects the far future of one era to the Big Bang of the next. <a href="https://doi.org/10.1126/science.1070462">Steinhardt and Turok</a> · <a href="https://www.penguin.co.uk/books/392219/cycles-of-time-by-roger-penrose/9781446402214">Penrose’s Cycles of Time</a> · <a href="https://doi.org/10.1007/s10714-023-03142-3">Conformal Cyclic Cosmology Framework</a></td></tr><tr><td><strong>A Quantum No-Boundary Proposal</strong></td><td>Hartle and Hawking propose a quantum description of the universe’s early state that avoids a sharp initial boundary. The proposal and an infinitely extended past are distinct possibilities. <a href="https://doi.org/10.1103/PhysRevD.28.2960">Original Paper</a></td></tr></tbody></table></div></section>
+<section id="traces"><h2>What Would Count as a Trace of an Earlier Era?</h2><p>Penrose’s proposal gives us an example to follow. Researchers looked for unusually uniform circles and spots called Hawking points in Planck and WMAP maps of the cosmic microwave background. In their 2024 analysis, Bodnia and colleagues accounted for unusually bright or dark spots and found no statistically significant support for the specific signatures they tested. The result tells us how easily an apparent trace can emerge from the way we search a map. <a href="https://doi.org/10.1088/1475-7516/2024/05/009">Bodnia et al.</a></p>
+<p>For a future claim to carry weight, a model would need to specify the pattern, say how often standard cosmology could produce something similar and describe how to test the difference on independent data. A convincing trace could support an earlier phase. Establishing how long that phase lasted would require further evidence.</p></section>
+<section id="arrows"><h2>Where Do the Two Quantum Arrows Fit?</h2><p>Guff, Shastry and Rocco derived equations in which a quantum system interacting with an environment can approach equilibrium in either direction away from a reference time. This is a result about an open quantum system. Applying a similar idea to the universe would require a cosmological model and observations that could test it. <a href="https://doi.org/10.1038/s41598-025-87323-x">Guff, Shastry and Rocco</a></p></section>
+<section id="cut"><h2>MultidimensionalCUT · Can One Timeline Tell the Whole Story?</h2><p><strong>In standard cosmology, one cosmic time coordinate orders the history.</strong> It corresponds to the time measured by ideal clocks moving with the overall expansion. One timeline can contain changes in expansion rate. A broader cosmological model could extend a single timeline arbitrarily far back. The two opposing directions in the open-system paper also use one time coordinate. An arrow describes a direction along that coordinate. <a href="https://assets.cambridge.org/97810095/16808/excerpt/9781009516808_excerpt.pdf">Jean-Luc Lehners, Quantum Cosmology</a> · <a href="https://doi.org/10.1088/0264-9381/21/1/015">Ellis and Maartens</a> · <a href="https://doi.org/10.1038/s41598-025-87323-x">Guff, Shastry and Rocco</a></p>
+<p><strong>MultidimensionalCUT gives us three perspectives on that timeline.</strong></p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Lens</th><th scope="col">Question for AkashicINQUIRY138</th></tr></thead><tbody><tr><td>Past</td><td>What earlier conditions could have led to the hot Big Bang and its low gravitational entropy?</td></tr><tr><td>Present</td><td>What can we infer today from the microwave background, light-element abundances and other surviving records?</td></tr><tr><td>Future</td><td>Which new observation could distinguish an earlier cosmic phase from the standard account?</td></tr></tbody></table></div>
+<p>These are perspectives used for inquiry. Extra physical time dimensions would be a further hypothesis. A model would need to define how clocks and causal relationships work, recover the successful one-time predictions of standard cosmology and give an observation on which the models differ. Mathematical work on evolution with multiple time dimensions illustrates why those conditions matter. <a href="https://akashicnet.org/akashicomni">MultidimensionalCUT in AkashicOMNI</a> · <a href="https://arxiv.org/abs/0812.0210">Craig and Weinstein</a> · <a href="https://akashicnet.org/research/quantum-memory-matrix">AkashicNET on Multidimensional Time</a></p>
+<h3>Could There Be Curled-Up Time in the Dark Sector?</h3>
+<p>Here, <strong>curled-up time</strong> would mean an additional timelike coordinate that wraps around after a finite interval. Ordinary cosmic time would remain a separate coordinate. Dvali, Gabadadze and Senjanović considered gravity propagating through additional time dimensions and examined possible causality problems and changes to gravity at short distances. Shtanov and Sahni explored an extra time dimension that can produce a cosmic bounce in a particular model. These papers develop neighbouring ideas. A link from compact time to the observed dark sector remains speculative. <a href="https://arxiv.org/abs/hep-ph/9910207">Constraints on Extra Time Dimensions</a> · <a href="https://doi.org/10.1016/S0370-2693(03">Bouncing Braneworlds</a>00179-5)</p>
+<p>The published <strong>Dark Dimension</strong> proposal uses an extra spatial dimension of roughly a micrometre. A related paper proposes that excitations of gravity in that dimension could account for dark matter. A compact-time alternative would need equations showing how the hidden time coordinate affects gravity, how ordinary causal order survives and which prediction differs from the spatial proposal and standard cosmology. <a href="https://doi.org/10.1007/JHEP02(2023">The Dark Dimension and the Swampland</a>022) · <a href="https://doi.org/10.1007/JHEP11(2023">Dark Dimension Gravitons as Dark Matter</a>109)</p></section>
+<section id="qmm"><h2>Could a QMM-Inspired Signal Change the Picture?</h2>
+<p>The published Quantum Memory Matrix is a hypothesis about physical quantum information and black holes. A proposal about animal communication would have to explain how information is written, carried and read. An independently replicated ability to identify a random, concealed message would motivate investigation of the mechanism. To bear on the Big Bang, the mechanism would also need to predict something observable in cosmology. <a href="https://doi.org/10.3390/e26121039">Original QMM Paper</a> · <a href="https://akashicnet.org/akashic-inquiry/qmm-emergent-spacetime">BQ002 and the No-Signalling Check</a></p></section>
+<section id="nexus"><h2>AkashicNEXUS³ · Discern, Deepen and Synthesis</h2><p><strong>Discern.</strong> Keep three claims distinct. Light-element abundances and the microwave background support a hot early universe. Compact spatial geometry is a separate hypothesis about the shape of space. An infinite past is a hypothesis about the duration of cosmic history. The quantum arrow-of-time result is a mathematical result for an open system.</p>
+<p><strong>Deepen.</strong> Put the two searches for circles side by side. The topology search asks whether the <strong>same pattern</strong> reaches us along two routes through compact space. The conformal cyclic search asks whether events in a <strong>previous era</strong> could leave particular patterns of their own. State the expected signatures, sky masks and detection thresholds before testing. Synthetic skies with and without the predicted signal can show how often the analysis would miss a real pattern or mistake a fluctuation for one. Planck and WMAP offer an instrument cross-check on a shared sky. <a href="https://doi.org/10.1051/0004-6361/201525829">Planck Topology Analysis</a> · <a href="https://doi.org/10.1088/1475-7516/2024/05/009">Bodnia et al.</a></p>
+<p><strong>Synthesis.</strong> A repeatable detection would have to favour a specific model over its competitors. Evidence for compact space would address geometry. Evidence for an earlier era would extend the part of cosmic history we can infer. Establishing an infinite past would still depend on the broader theory and how it accounts for those observations. <a href="https://akashicnet.org/akashicnexus">AkashicNEXUS</a></p></section>
+<section id="omni"><h2>AkashicOMNI · Twelve Perspectives</h2><div class="table-wrap"><table><thead><tr><th scope="col">Perspective</th><th scope="col">Application to the Inquiry</th></tr></thead><tbody><tr><td>AWAKEN</td><td>Ask what observation could distinguish a finite spatial volume from an earlier era.</td></tr><tr><td>HIERATIC</td><td>Trace the different meanings of beginning, eternity and no boundary.</td></tr><tr><td>HOMESENSE</td><td>Imagine a sequence of snapshots. The size of one snapshot and the length of the sequence answer different questions.</td></tr><tr><td>ADAPT</td><td>Revise a model’s predicted signature when its original search proves vulnerable to ordinary fluctuations.</td></tr><tr><td>REGENERATE</td><td>Preserve published null results and the conditions under which they were obtained for later researchers.</td></tr><tr><td>TRANSCEND</td><td>Consider a past-eternal universe, a cycle and a quantum boundary as distinct proposals.</td></tr><tr><td>#METAD</td><td>Label the 13.8-billion-year estimate as model-based, the artwork as illustration and the infinite past as a hypothesis.</td></tr><tr><td>ACTC</td><td>Credit the observers, theorists and independent analyses that tested their predictions.</td></tr><tr><td>CUT · Past</td><td>Follow the transition from the hot Big Bang evidence to models of earlier conditions.</td></tr><tr><td>CUT · Present</td><td>Record which microwave-background signatures were checked and what the searches found.</td></tr><tr><td>CUT · Future</td><td>Ask which prediction would survive tests with independently specified methods and well-characterised sensitivity.</td></tr><tr><td>UMASC</td><td>Keep the scales distinct, from an open quantum system to the observable cosmos and from there to the whole universe.</td></tr></tbody></table></div>
+<p><strong>AkashicNET Synthesis.</strong> Space could be finite at each moment while the succession of moments extends indefinitely. The question becomes scientific where a specific model gives us a signal that could turn out differently. <a href="https://akashicnet.org/akashicomni">AkashicOMNI</a></p></section>
+<section id="enhance"><h2>AkashicENHANCE · Changes and Rechecks</h2><div class="table-wrap"><table><thead><tr><th scope="col">Question or Editorial Decision</th><th scope="col">Revision and Reason</th></tr></thead><tbody><tr><td>Could time flow forever in a finite structure?</td><td>Specify that finite refers to spatial volume. Elapsed cosmic time and the thermodynamic arrow then become separate questions.</td></tr><tr><td>A circle in the sky could be a trace of an earlier era.</td><td>The review identifies two different predictions involving circles and records the relevant null results.</td></tr><tr><td>A trace could take us into an infinite past.</td><td>A detected trace could support a particular earlier phase. Its duration would require a model and further evidence.</td></tr><tr><td>The image depicts unbounded time.</td><td>The caption explains how the depicted slices and ribbon represent space and temporal succession.</td></tr></tbody></table></div>
+<p>The source checks cover the published mathematical and observational claims cited in the draft. The cosmology comparisons remain open to revision. <a href="https://akashicnet.org/akashicenhance">AkashicENHANCE</a></p></section>
+<section id="status"><h2>Source Trail and Research Status</h2><ul><li><strong>AkashicTRACE.</strong> Cite the journal version of Guff, Shastry and Rocco for the quantum result, with their arXiv record as access to the manuscript and its version history. Trace the claim to the derived equations before using press or social coverage. <a href="https://akashicnet.org/akashictrace/nexus-guide">AkashicTRACE</a> · <a href="https://doi.org/10.1038/s41598-025-87323-x">Journal Article</a> · <a href="https://arxiv.org/abs/2311.08486">arXiv Version History</a></li><li><strong>AkashicPRISM and Paper Reader.</strong> Keep the Planck age fit, the Planck topology analysis and the Bodnia analysis as distinct records. Note when they use overlapping microwave-background data. For each search, record the map, the target signature, the test statistic, the reported sensitivity and any stated selection effects. The links below provide the source catalogue and a tool for recording reading notes. <a href="https://akashicnet.org/data/sources">PRISM Source Catalogue</a> · <a href="https://akashicnet.org/akashic-inquiry/paper-reader">Paper Reader</a></li><li><strong>AkashicSTATE.</strong> The standard hot-phase account has observational support. The finite-space and infinite-past questions remain open. Revisit the status if a model predicts a distinctive signature and a published analysis detects it at stated sensitivity against credible alternatives. This draft records a source review. It contains no reanalysis of microwave-background data. <a href="https://akashicnet.org/akashicstate">AkashicSTATE</a></li></ul></section>
+<section id="spirit"><h2>AkashicSPIRIT · Mettā-Awareness</h2><p>Look at the luminous snapshots in the cinematic vision for a moment. Notice how it feels to imagine a universe with no first moment, and let the question stay open. Then bring to mind one person whose day you could make easier. <em>May you be well.</em> Let the wish inform one action you can take today. This is a contemplative reflection prompted by the artwork. <a href="https://akashicnet.org/akashicspirit">AkashicSPIRIT</a></p></section>
+<section id="deep-time"><h2>Deep Time as Lived Experience</h2>
+<p>Christopher M. Bache used <em>deep time</em> in a 2015 autobiographical paper about LSD to describe experiencing his life as a whole. A separate qualitative psilocybin study records a participant experiencing versions of herself at different ages together. These reports describe how time can feel. Questions about the physical universe need astronomical evidence. <a href="https://galileocommission.org/wp-content/uploads/Library%28all%29/Bache-2015-Death-and-Rebirth-in-LSD-Therapy-An-Autobiographical-study.pdf">Bache’s Account</a> · <a href="https://doi.org/10.1002/brb3.71807">Qualitative Psilocybin Study</a></p></section>
+<section id="watch"><h2>Watch, Read and Discuss</h2><ul><li><strong>PBS Space Time</strong> introduces the question of what could precede the hot Big Bang. <a href="https://www.pbs.org/video/what-happened-before-the-big-bang-y76rlj/">What Happened Before the Big Bang?</a></li><li><strong>Sean Carroll at Caltech</strong> connects the everyday arrow of time to entropy and the conditions of the early universe. The lecture begins at 4:11. <a href="https://www.youtube.com/watch?v=hagHHV6RYZ8&amp;t=251s">The Origin of the Universe and the Arrow of Time</a></li><li><strong>Neil Turok at Perimeter Institute</strong> discusses a further proposal in which the eras before and after the Big Bang are related by a symmetry that includes reversing time. <a href="https://perimeterinstitute.ca/events/secrets-universe-hiding-plain-sight-neil-turok-public-lecture">Public Lecture</a> · <a href="https://doi.org/10.1103/PhysRevLett.121.251301">Boyle, Finn and Turok’s Paper</a></li><li><strong>University of Surrey</strong> explains what Guff, Shastry and Rocco derived and includes commentary from the authors. <a href="https://www.surrey.ac.uk/news/physicists-uncover-evidence-two-arrows-time-emerging-quantum-realm">Two Arrows of Time in Open Quantum Systems</a></li><li><strong>Reddit</strong> has an r/askscience discussion about how cyclic models interpret the Big Bang. <a href="https://www.reddit.com/r/askscience/comments/1bskkr8/">What Was Before the Big Bang?</a></li></ul></section>
+<section id="reading"><h2>HOMESENSE902 Reading Trail</h2><p>Einstein’s Brownian motion example asks how the visible motion of a particle can tell us about the unseen molecules around it. The cosmology question follows that same method. <strong>What can we observe today, and what would make it the trace of an earlier universe?</strong></p>
+<p>The figure-eight animation offers a model of indefinitely increasing elapsed time along a path of fixed size. The BQ002 companion asks a separate physical question about how time could emerge from a quantum description. <a href="https://akashicnet.org/visuals/time-in-a-finite-figure-eight">AkashicINQUIRY008 · Infinity Has No Last Lap</a> · <a href="https://akashicnet.org/akashic-inquiry/qmm-emergent-spacetime">BQ002 Companion · Can Spacetime Emerge From Quantum Structure?</a></p></section></main>
+<footer>AkashicNET · Public Research Companion · Open Question</footer><script>
+(() => {
+  const view = document.getElementById('ocean');
+  const g = view.getContext('2d');
+  if (!g) return;
+  const play = document.getElementById('play');
+  const lapCounter = document.getElementById('lap');
+  const elapsedCounter = document.getElementById('elapsed');
+  const period = 4000;
+  let elapsed = 0;
+  let started = null;
+  let frame = null;
+  const path = phase => [500 + 365 * Math.sin(phase), 224 + 89 * Math.sin(2 * phase)];
+  const cast = [
+    { icon:'🏄', colour:'#ffcd84', phase:0 },
+    { icon:'🐈', colour:'#ffadce', phase:0.31 },
+    { icon:'🐕', colour:'#a9e3ff', phase:0.62 },
+    { icon:'🐸', colour:'#b7f4ba', phase:0.93 },
+  ];
+  const backdrop = document.createElement('canvas');
+  backdrop.width = view.width;
+  backdrop.height = view.height;
+  const b = backdrop.getContext('2d');
+  const sky=b.createLinearGradient(0,0,0,190);
+  sky.addColorStop(0,'#081225');sky.addColorStop(1,'#32425d');
+  b.fillStyle=sky;b.fillRect(0,0,1000,190);
+  const sunset=b.createRadialGradient(721,146,3,721,146,193);
+  sunset.addColorStop(0,'#b3775b');sunset.addColorStop(1,'#73545100');
+  b.fillStyle=sunset;b.fillRect(0,0,1000,186);
+  b.fillStyle='#ffe2ad';b.beginPath();b.arc(721,123,33,0,Math.PI*2);b.fill();
+  const sea=b.createLinearGradient(0,154,0,420);
+  sea.addColorStop(0,'#245260');sea.addColorStop(1,'#071926');
+  b.fillStyle=sea;b.fillRect(0,153,1000,267);
+  for (let i=0;i<35;i++) {
+    const y=157+i*i*.211;
+    const shimmer=25+Math.sin(i*1.12)*17;
+    b.strokeStyle=i%3===0?'#d7a47a54':'#86e2d431';
+    b.beginPath();b.moveTo(721-shimmer-i*1.1,y);b.lineTo(721+shimmer+i*1.8,y);b.stroke();
+    b.strokeStyle='#8fdce323';b.beginPath();b.moveTo(0,y);b.lineTo(1000,y);b.stroke();
+  }
+  b.fillStyle='#142333';b.fillRect(0,145,332,9);
+  for(let i=0;i<12;i++) b.fillRect(i*27,148,5,39-(i%3)*3);
+  b.beginPath();b.moveTo(312,146);b.lineTo(323,127);b.lineTo(337,146);b.fill();
+  b.beginPath();
+  for(let i=0;i<=320;i++){const [x,y]=path(i/320*Math.PI*2);if(i===0)b.moveTo(x,y);else b.lineTo(x,y);}
+  b.closePath();
+  b.strokeStyle='#43e1d944'; b.lineWidth=15; b.stroke();
+  b.strokeStyle='#a1f2de'; b.lineWidth=4; b.shadowColor='#65ffe3'; b.shadowBlur=15; b.stroke();
+  const phaseAt = (ms, offset) => (ms % period) / period * Math.PI * 2 + offset;
+  function paint(ms){
+    g.drawImage(backdrop,0,0);
+    for(const rider of cast){
+      const theta=phaseAt(ms,rider.phase);
+      const [x,y]=path(theta);
+      g.save();g.translate(x,y);
+      g.fillStyle=rider.colour;g.shadowColor=rider.colour;g.shadowBlur=15;
+      g.beginPath();g.ellipse(0,5,16,3,0,0,Math.PI*2);g.fill();
+      g.shadowBlur=0;g.textAlign='center';g.textBaseline='bottom';g.font='31px system-ui';g.fillText(rider.icon,0,6);g.restore();
+    }
+    const display = (ms / 1000).toFixed(1) + ' s';
+    if (elapsedCounter.textContent !== display) elapsedCounter.textContent = display;
+    const count = String(Math.floor(ms / period));
+    if (lapCounter.textContent !== count) lapCounter.textContent = count;
+  }
+  function tick(now){paint(elapsed + now - started);frame=requestAnimationFrame(tick);}
+  play.addEventListener('click', () => {
+    if(started === null){
+      started=performance.now();play.textContent='Pause';frame=requestAnimationFrame(tick);
+    }else{
+      elapsed+=performance.now()-started;started=null;cancelAnimationFrame(frame);frame=null;play.textContent='Play';paint(elapsed);
+    }
+  });
+  document.getElementById('step').addEventListener('click', () => {
+    elapsed+=period;
+    paint(elapsed+(started===null?0:performance.now()-started));
+  });
+  document.getElementById('reset').addEventListener('click', () => {
+    elapsed=0;
+    if(started!==null)started=performance.now();
+    paint(elapsed);
+  });
+  paint(0);
+})();</script></body></html>
